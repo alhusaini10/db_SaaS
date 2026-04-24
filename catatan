@@ -1,0 +1,1 @@
+express untuk menjalankan server, body-parser untuk parsing request body, sqlite3 untuk database sqlite. 
